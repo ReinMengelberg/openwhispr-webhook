@@ -1,0 +1,17 @@
+{
+  "name": "openwhispr-webhook",
+  "version": "1.0.0",
+  "description": "Send finished OpenWhispr meeting notes to a webhook (n8n, Zapier, Make, your own endpoint). Runs locally next to the OpenWhispr desktop app.",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "check": "node openwhispr-webhook.mjs --check",
+    "dry-run": "node openwhispr-webhook.mjs --dry-run"
+  },
+  "dependencies": {
+    "@openwhispr/cli": "0.3.0"
+  }
+}

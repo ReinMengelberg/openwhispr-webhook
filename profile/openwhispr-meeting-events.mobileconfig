@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadType</key>
+      <string>com.apple.ManagedClient.preferences</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>PayloadIdentifier</key>
+      <string>local.openwhispr-webhook.meeting-events.settings</string>
+      <key>PayloadUUID</key>
+      <string>98C5CA2B-0201-45A0-8A39-71D1104D951D</string>
+      <key>PayloadDisplayName</key>
+      <string>OpenWhispr meeting audit log</string>
+      <key>PayloadEnabled</key>
+      <true/>
+      <key>PayloadContent</key>
+      <dict>
+        <key>com.gizmolabs.openwhispr</key>
+        <dict>
+          <key>Forced</key>
+          <array>
+            <dict>
+              <key>mcx_preference_settings</key>
+              <dict>
+                <key>AuditLogPath</key>
+                <string>/Users/Shared/openwhispr-audit</string>
+              </dict>
+            </dict>
+          </array>
+        </dict>
+      </dict>
+    </dict>
+  </array>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+  <key>PayloadIdentifier</key>
+  <string>local.openwhispr-webhook.meeting-events</string>
+  <key>PayloadUUID</key>
+  <string>8EBCAF0E-6B77-497C-8A92-5AC0D0B0D5F4</string>
+  <key>PayloadDisplayName</key>
+  <string>OpenWhispr Webhook: meeting events</string>
+  <key>PayloadDescription</key>
+  <string>Turns on OpenWhispr's meeting audit log (start and stop times plus note IDs, no content) in /Users/Shared/openwhispr-audit, so OpenWhispr Webhook can send a note as soon as its recording stops. Sets nothing else.</string>
+  <key>PayloadOrganization</key>
+  <string>OpenWhispr Webhook</string>
+  <key>PayloadScope</key>
+  <string>System</string>
+</dict>
+</plist>
