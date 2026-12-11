@@ -1,6 +1,6 @@
 {
   "name": "openwhispr-webhook",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Send finished OpenWhispr meeting notes to a webhook (n8n, Zapier, Make, your own endpoint). Runs locally next to the OpenWhispr desktop app.",
   "private": true,
   "license": "MIT",
